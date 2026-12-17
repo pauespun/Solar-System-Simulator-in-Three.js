@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Simulador del Sistema Solar</title>
+</head>
+<body>
+  <div id="app">
+    
+    <aside id="planet-info" class="planet-info hidden">
+
+      <button
+        id="close-info"
+        class="close-button"
+        type="button"
+      >
+        ×
+      </button>
+
+      <p class="panel-label">PLANETA SELECCIONADO</p>
+
+      <h2 id="planet-name"></h2>
+
+      <p id="planet-type"></p>
+
+      <dl class="planet-data">
+
+        <div>
+          <dt>Diámetro</dt>
+          <dd id="planet-diameter"></dd>
+        </div>
+
+        <div>
+          <dt>Distancia media al Sol</dt>
+          <dd id="planet-distance"></dd>
+        </div>
+
+        <div>
+          <dt>Período orbital</dt>
+          <dd id="planet-period"></dd>
+        </div>
+
+      </dl>
+
+      <p id="planet-description" class="planet-description"></p>
+
+    </aside>
+
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
+
